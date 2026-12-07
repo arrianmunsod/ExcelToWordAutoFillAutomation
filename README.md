@@ -4,6 +4,9 @@ A Python desktop application that automates the generation of Microsoft Word doc
 
 The application allows users to select an Excel workbook, choose specific worksheet rows, map Excel column headers to Word placeholders, and automatically generate individual Word documents using a predefined `.docx` template.
 
+`Click the thumbnail to watch the demo on YouTube.`
+[![Watch the video](https://img.youtube.com/vi/BbQPWyUvDN8/maxresdefault.jpg)](https://www.youtube.com/watch?v=BbQPWyUvDN8)
+
 ## Features
 
 - **Excel Integration** – Load Excel workbooks (`.xlsx`) and select worksheets.
