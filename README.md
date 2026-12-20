@@ -4,8 +4,29 @@ A Python desktop application that automates the generation of Microsoft Word doc
 
 The application allows users to select an Excel workbook, choose specific worksheet rows, map Excel column headers to Word placeholders, and automatically generate individual Word documents using a predefined `.docx` template.
 
-`Click the thumbnail to watch the demo on YouTube.`
-[![Watch the video](https://img.youtube.com/vi/BbQPWyUvDN8/maxresdefault.jpg)](https://www.youtube.com/watch?v=BbQPWyUvDN8)
+## Download
+
+**Want to use the application without installing Python or setting up the development environment?**
+
+Download the ready-to-run Windows executable from the latest GitHub release.
+
+### [⬇️ Download Excel to Word AutoFill Automation v1.0.0](https://github.com/arrianmunsod/ExcelToWordAutoFillAutomation/releases/tag/v.1.0.0)
+
+**Installation:**
+
+1. Visit the GitHub release page using the download link above.
+2. Under **Assets**, download `Excel-to-Word AutoFill Automation_executable.exe`.
+3. Save the executable to your preferred folder.
+4. Double-click the `.exe` file to launch the application.
+
+No Python installation or manual dependency setup is required when using the standalone executable.
+
+**Requirements:** Windows 10 or Windows 11.
+
+---
+
+`Click the thumbnail to watch the demo on YouTube.`\
+
 
 ## Features
 
@@ -36,13 +57,13 @@ The application follows a simple workflow:
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Main programming language |
-| PySide6 | Desktop graphical user interface |
-| openpyxl | Reading Excel workbooks |
-| python-docx | Reading and generating Word documents |
-| JSON | Saving application configurations and generation logs |
+| Technology  | Purpose                                               |
+| ----------- | ----------------------------------------------------- |
+| Python      | Main programming language                             |
+| PySide6     | Desktop graphical user interface                      |
+| openpyxl    | Reading Excel workbooks                               |
+| python-docx | Reading and generating Word documents                 |
+| JSON        | Saving application configurations and generation logs |
 
 ## Project Structure
 
@@ -69,6 +90,7 @@ ExcelToWordAutofillAutomation/
 Contains the main application interface and GUI functionality.
 
 Responsibilities include:
+
 - Creating the application window and interface.
 - Selecting Excel workbooks and Word templates.
 - Displaying worksheet data in a selectable table.
@@ -83,6 +105,7 @@ Responsibilities include:
 Contains the core document processing functionality.
 
 Responsibilities include:
+
 - Reading Excel worksheets using openpyxl.
 - Extracting column headers and worksheet records.
 - Detecting placeholders in Word documents.
@@ -108,7 +131,7 @@ Contains automated tests for the document generation engine.
 ## Requirements
 
 - Windows 10 or Windows 11
-- Python 3.11 or newer
+- Python 3.11 or newer (source code installation only)
 - Microsoft Excel or another application capable of editing `.xlsx` files
 - Microsoft Word or another application capable of opening `.docx` files
 
@@ -118,7 +141,7 @@ Contains automated tests for the document generation engine.
 
 Download Python from:
 
-https://www.python.org/downloads/windows/
+[https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
 
 During installation, enable the Python launcher (`py`).
 
@@ -127,7 +150,7 @@ During installation, enable the Python launcher (`py`).
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ExcelToWordAutofillAutomation.git
+git clone https://github.com/arrianmunsod/ExcelToWordAutoFillAutomation.git
 ```
 
 Alternatively, download the repository as a ZIP file and extract it.
@@ -186,11 +209,11 @@ Create an Excel worksheet with column headers in the first row.
 
 Example:
 
-| Full Name | Department | Position | Email Address |
-|---|---|---|---|
-| John Smith | IT | Technician | john@example.com |
-| Jane Doe | HR | Manager | jane@example.com |
-| Mark Wilson | Finance | Analyst | mark@example.com |
+| Full Name   | Department | Position   | Email Address                                |
+| ----------- | ---------- | ---------- | -------------------------------------------- |
+| John Smith  | IT         | Technician | [john@example.com](mailto\:john@example.com) |
+| Jane Doe    | HR         | Manager    | [jane@example.com](mailto\:jane@example.com) |
+| Mark Wilson | Finance    | Analyst    | [mark@example.com](mailto\:mark@example.com) |
 
 Each subsequent non-empty row represents one record.
 
@@ -223,6 +246,7 @@ Review the mappings and make adjustments if necessary.
 Use the checkboxes in the Excel preview table.
 
 You can:
+
 - Select individual rows.
 - Select multiple rows.
 - Select non-consecutive rows.
@@ -260,6 +284,7 @@ The document processing engine uses openpyxl to read Excel data and python-docx 
 The engine extracts worksheet records, detects placeholders, maps Excel values, and replaces matching placeholders in the Word template.
 
 It supports placeholders inside:
+
 - Normal paragraphs.
 - Table cells.
 - Nested tables.
@@ -327,16 +352,10 @@ Test the packaged application on the target Windows system before distributing i
 
 This project is provided for educational and personal use. You may modify and extend the source code to suit your requirements.
 
-## Development Note 
+## Development Note
 
 AI-assisted development. Code reviewed and tested by the author.
-<br>
-*
+\<br>
+\*
 
-<p align="center">
-  <a href="https://github.com/arrianmunsod">
-    <strong>← BACK TO ARRIAN'S GITHUB PROFILE</strong>
-  </a>
-  <br>
-  <sub>Explore more projects, scripts, and technical documentation.</sub>
-</p>
+\<p align="center">   \<a href="[https://github.com/arrianmunsod](https://github.com/arrianmunsod)">     \<strong>← BACK TO ARRIAN'S GITHUB PROFILE\</strong>   \</a>   \<br>   \<sub>Explore more projects, scripts, and technical documentation.\</sub> \</p>
